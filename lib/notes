@@ -1,0 +1,11 @@
+  final List<Map<String, String>> planets = [
+    {"name": "earth", "image": "assets/images/earth.png"},
+    {"name": "mercury", "image": "assets/images/mercury.png"},
+    {"name": "mars", "image": "assets/images/mars.png"},
+    {"name": "uranus", "image": "assets/images/uranus.png"},
+    {"name": "venus", "image": "assets/images/venus.png"},
+    {"name": "sun", "image": "assets/images/sun.png"},
+    {"name": "saturn", "image": "assets/images/saturn.png"},
+    {"name": "neptune", "image": "assets/images/neptune.png"},
+    {"name": "jupiter", "image": "assets/images/jupiter.png"},
+  ]
